@@ -1,4 +1,5 @@
 npm init -y
+
 npm install --save-dev jest
 
 untuk testing gunakan
